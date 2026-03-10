@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Star-Gazer: Vibe Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="starCanvas"></canvas>
+
+    <div class="controls">
+        <button onclick="formConstellation('orion')">Orion</button>
+        <button onclick="formConstellation('ursaMajor')">Ursa Major</button>
+        <button onclick="formConstellation('cassiopeia')">Cassiopeia</button>
+        <button onclick="resetStars()">Reset Space</button>
+    </div>
+
+    <div id="infoBox">
+        <h2 id="constName"></h2>
+        <p id="constDesc"></p>
+        <button id="closeBtn" onclick="closeInfo()">Close</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
